@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.wellnessz.sarvah",
+      "sha256_cert_fingerprints": [
+        "5D:58:24:63:85:03:A3:D0:05:EB:9B:64:42:C9:75:AB:C1:65:4D:7A:CB:59:6E:91:84:A8:EE:F8:A7:0F:3D:EE"
+      ]
+    }
+  }
+]
